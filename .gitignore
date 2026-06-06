@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+
+# Frappe runtime
+sites/
+logs/
+private/
+public/
+
+# Secrets — never commit
+.env
+*.env
+.env.*
+secrets/
+*.creds
+*.key
+*.pem
+
+# Generated evidence
+pdf_evidence/
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

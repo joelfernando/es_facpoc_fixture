@@ -1,0 +1,7 @@
+app_name = "es_facpoc_fixture"
+app_title = "FACPOC Fixture"
+app_publisher = "Engineered Solutions PoC"
+app_description = "Synthetic fixture for FAC PoC — not for production"
+app_email = "noreply@example.invalid"
+app_license = "MIT"
+app_version = "0.1.0"
